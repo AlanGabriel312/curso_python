@@ -1,0 +1,6 @@
+# Ignorar ambiente virtual do Python
+meu_env/
+__pycache__/
+*.pyc
+
+*.csv
